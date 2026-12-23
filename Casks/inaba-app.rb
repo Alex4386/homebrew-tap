@@ -1,7 +1,7 @@
 # Written by scripts/homebrew-tap.sh in Alex4386/inaba; changes here are replaced by the next release.
 cask "inaba-app" do
-  version "0.0.1-alpha.59"
-  sha256 "665f1b0752141bbbe4e4ea7acb4f97bc0302e556f6af553d370195ab47b61e45"
+  version "0.0.1-alpha.60"
+  sha256 "683b4cd5a726a552d63eec27348d668cd86fc46546fb9c6a34e14b54f53d30a6"
 
   url "https://github.com/Alex4386/inaba/releases/download/v#{version}/inaba-app_v#{version}_darwin_universal.dmg"
   name "Inaba"
