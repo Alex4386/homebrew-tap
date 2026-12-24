@@ -13,22 +13,22 @@ class InabaServer < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/Alex4386/inaba/releases/download/v0.0.1-alpha.60/inaba_v0.0.1-alpha.60_darwin_arm64.tar.gz"
-      sha256 "138186e18aac62add0f9ad4bbf94c4e0b3c72559287448cbeb3d66e4ede844e2"
+      url "https://github.com/Alex4386/inaba/releases/download/v0.0.1-alpha.61/inaba_v0.0.1-alpha.61_darwin_arm64.tar.gz"
+      sha256 "8b658ae71267ff9dc3329f6dd7535c99859fb9e7b86ebcfb876cc790bff76fda"
     end
     on_intel do
-      url "https://github.com/Alex4386/inaba/releases/download/v0.0.1-alpha.60/inaba_v0.0.1-alpha.60_darwin_amd64.tar.gz"
-      sha256 "6de5aa3da95a18b7fb65a5b3ec50c72e40d4bda127c707238cb68716cd78cf9e"
+      url "https://github.com/Alex4386/inaba/releases/download/v0.0.1-alpha.61/inaba_v0.0.1-alpha.61_darwin_amd64.tar.gz"
+      sha256 "f4e975b82ace7e80ab30adee677febcbd81d3c9b70d29b2b1a532688afaca30c"
     end
   end
   on_linux do
     on_arm do
-      url "https://github.com/Alex4386/inaba/releases/download/v0.0.1-alpha.60/inaba_v0.0.1-alpha.60_linux_arm64.tar.gz"
-      sha256 "4fc6b2c7ec19be81911a5e23e3c25931ee0a07424364f4eec5b21edd037cac86"
+      url "https://github.com/Alex4386/inaba/releases/download/v0.0.1-alpha.61/inaba_v0.0.1-alpha.61_linux_arm64.tar.gz"
+      sha256 "fb54c6f451bdb670f6715bafd8ceabf255aace30bb7dc0312edcd8aa1141e4b5"
     end
     on_intel do
-      url "https://github.com/Alex4386/inaba/releases/download/v0.0.1-alpha.60/inaba_v0.0.1-alpha.60_linux_amd64.tar.gz"
-      sha256 "1599fc483f2a06802270b05bcd6a380d366ec9ab31dde8037b3c1c30027a6fb6"
+      url "https://github.com/Alex4386/inaba/releases/download/v0.0.1-alpha.61/inaba_v0.0.1-alpha.61_linux_amd64.tar.gz"
+      sha256 "102f1b60688c4f176ce902f5e84e418e9bb6e72503357303c41898baacb4555c"
     end
   end
 
